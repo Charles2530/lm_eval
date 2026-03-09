@@ -1,0 +1,4993 @@
+{
+  "results": {
+    "mmlu_redux_abstract_algebra_generative": {
+      "name": "mmlu_redux_abstract_algebra_generative",
+      "alias": "abstract_algebra",
+      "sample_len": 89,
+      "exact_match,default": 0.0449438202247191,
+      "exact_match_stderr,default": 0.0220855447501937
+    },
+    "mmlu_redux_anatomy_generative": {
+      "name": "mmlu_redux_anatomy_generative",
+      "alias": "anatomy",
+      "sample_len": 99,
+      "exact_match,default": 0.16161616161616163,
+      "exact_match_stderr,default": 0.03718354610887484
+    },
+    "mmlu_redux_astronomy_generative": {
+      "name": "mmlu_redux_astronomy_generative",
+      "alias": "astronomy",
+      "sample_len": 94,
+      "exact_match,default": 0.1595744680851064,
+      "exact_match_stderr,default": 0.03797430614378276
+    },
+    "mmlu_redux_college_biology_generative": {
+      "name": "mmlu_redux_college_biology_generative",
+      "alias": "college_biology",
+      "sample_len": 98,
+      "exact_match,default": 0.1326530612244898,
+      "exact_match_stderr,default": 0.034440480044468265
+    },
+    "mmlu_redux_college_chemistry_generative": {
+      "name": "mmlu_redux_college_chemistry_generative",
+      "alias": "college_chemistry",
+      "sample_len": 75,
+      "exact_match,default": 0.12,
+      "exact_match_stderr,default": 0.03777601126412142
+    },
+    "mmlu_redux_college_computer_science_generative": {
+      "name": "mmlu_redux_college_computer_science_generative",
+      "alias": "college_computer_science",
+      "sample_len": 97,
+      "exact_match,default": 0.18556701030927836,
+      "exact_match_stderr,default": 0.03967733071737279
+    },
+    "mmlu_redux_college_mathematics_generative": {
+      "name": "mmlu_redux_college_mathematics_generative",
+      "alias": "college_mathematics",
+      "sample_len": 99,
+      "exact_match,default": 0.10101010101010101,
+      "exact_match_stderr,default": 0.030440148787487714
+    },
+    "mmlu_redux_college_physics_generative": {
+      "name": "mmlu_redux_college_physics_generative",
+      "alias": "college_physics",
+      "sample_len": 100,
+      "exact_match,default": 0.13,
+      "exact_match_stderr,default": 0.03379976689896309
+    },
+    "mmlu_redux_computer_security_generative": {
+      "name": "mmlu_redux_computer_security_generative",
+      "alias": "computer_security",
+      "sample_len": 97,
+      "exact_match,default": 0.25773195876288657,
+      "exact_match_stderr,default": 0.0446404847311566
+    },
+    "mmlu_redux_conceptual_physics_generative": {
+      "name": "mmlu_redux_conceptual_physics_generative",
+      "alias": "conceptual_physics",
+      "sample_len": 92,
+      "exact_match,default": 0.2717391304347826,
+      "exact_match_stderr,default": 0.04663359344550875
+    },
+    "mmlu_redux_electrical_engineering_generative": {
+      "name": "mmlu_redux_electrical_engineering_generative",
+      "alias": "electrical_engineering",
+      "sample_len": 98,
+      "exact_match,default": 0.19387755102040816,
+      "exact_match_stderr,default": 0.040140095674141694
+    },
+    "mmlu_redux_elementary_mathematics_generative": {
+      "name": "mmlu_redux_elementary_mathematics_generative",
+      "alias": "elementary_mathematics",
+      "sample_len": 97,
+      "exact_match,default": 0.1134020618556701,
+      "exact_match_stderr,default": 0.03236221340521884
+    },
+    "mmlu_redux_high_school_biology_generative": {
+      "name": "mmlu_redux_high_school_biology_generative",
+      "alias": "high_school_biology",
+      "sample_len": 95,
+      "exact_match,default": 0.18947368421052632,
+      "exact_match_stderr,default": 0.040419792813514044
+    },
+    "mmlu_redux_high_school_chemistry_generative": {
+      "name": "mmlu_redux_high_school_chemistry_generative",
+      "alias": "high_school_chemistry",
+      "sample_len": 99,
+      "exact_match,default": 0.10101010101010101,
+      "exact_match_stderr,default": 0.03044014878748772
+    },
+    "mmlu_redux_high_school_computer_science_generative": {
+      "name": "mmlu_redux_high_school_computer_science_generative",
+      "alias": "high_school_computer_science",
+      "sample_len": 100,
+      "exact_match,default": 0.19,
+      "exact_match_stderr,default": 0.03942772444036624
+    },
+    "mmlu_redux_high_school_mathematics_generative": {
+      "name": "mmlu_redux_high_school_mathematics_generative",
+      "alias": "high_school_mathematics",
+      "sample_len": 100,
+      "exact_match,default": 0.14,
+      "exact_match_stderr,default": 0.03487350880197772
+    },
+    "mmlu_redux_high_school_physics_generative": {
+      "name": "mmlu_redux_high_school_physics_generative",
+      "alias": "high_school_physics",
+      "sample_len": 97,
+      "exact_match,default": 0.14432989690721648,
+      "exact_match_stderr,default": 0.035867054544928
+    },
+    "mmlu_redux_high_school_statistics_generative": {
+      "name": "mmlu_redux_high_school_statistics_generative",
+      "alias": "high_school_statistics",
+      "sample_len": 98,
+      "exact_match,default": 0.12244897959183673,
+      "exact_match_stderr,default": 0.033283416970691176
+    },
+    "mmlu_redux_machine_learning_generative": {
+      "name": "mmlu_redux_machine_learning_generative",
+      "alias": "machine_learning",
+      "sample_len": 89,
+      "exact_match,default": 0.1348314606741573,
+      "exact_match_stderr,default": 0.03640865560903294
+    },
+    "mmlu_redux_business_ethics_generative": {
+      "name": "mmlu_redux_business_ethics_generative",
+      "alias": "business_ethics",
+      "sample_len": 85,
+      "exact_match,default": 0.2823529411764706,
+      "exact_match_stderr,default": 0.049114753600680516
+    },
+    "mmlu_redux_clinical_knowledge_generative": {
+      "name": "mmlu_redux_clinical_knowledge_generative",
+      "alias": "clinical_knowledge",
+      "sample_len": 99,
+      "exact_match,default": 0.24242424242424243,
+      "exact_match_stderr,default": 0.04329004329004327
+    },
+    "mmlu_redux_college_medicine_generative": {
+      "name": "mmlu_redux_college_medicine_generative",
+      "alias": "college_medicine",
+      "sample_len": 87,
+      "exact_match,default": 0.1724137931034483,
+      "exact_match_stderr,default": 0.04073271884266335
+    },
+    "mmlu_redux_global_facts_generative": {
+      "name": "mmlu_redux_global_facts_generative",
+      "alias": "global_facts",
+      "sample_len": 88,
+      "exact_match,default": 0.17045454545454544,
+      "exact_match_stderr,default": 0.040314823346707176
+    },
+    "mmlu_redux_human_aging_generative": {
+      "name": "mmlu_redux_human_aging_generative",
+      "alias": "human_aging",
+      "sample_len": 87,
+      "exact_match,default": 0.27586206896551724,
+      "exact_match_stderr,default": 0.04819560289115228
+    },
+    "mmlu_redux_management_generative": {
+      "name": "mmlu_redux_management_generative",
+      "alias": "management",
+      "sample_len": 99,
+      "exact_match,default": 0.13131313131313133,
+      "exact_match_stderr,default": 0.03411714406215555
+    },
+    "mmlu_redux_marketing_generative": {
+      "name": "mmlu_redux_marketing_generative",
+      "alias": "marketing",
+      "sample_len": 96,
+      "exact_match,default": 0.3125,
+      "exact_match_stderr,default": 0.047555369390792634
+    },
+    "mmlu_redux_medical_genetics_generative": {
+      "name": "mmlu_redux_medical_genetics_generative",
+      "alias": "medical_genetics",
+      "sample_len": 100,
+      "exact_match,default": 0.24,
+      "exact_match_stderr,default": 0.04292346959909283
+    },
+    "mmlu_redux_miscellaneous_generative": {
+      "name": "mmlu_redux_miscellaneous_generative",
+      "alias": "miscellaneous",
+      "sample_len": 90,
+      "exact_match,default": 0.24444444444444444,
+      "exact_match_stderr,default": 0.045554185296526196
+    },
+    "mmlu_redux_nutrition_generative": {
+      "name": "mmlu_redux_nutrition_generative",
+      "alias": "nutrition",
+      "sample_len": 97,
+      "exact_match,default": 0.1958762886597938,
+      "exact_match_stderr,default": 0.040505756818303346
+    },
+    "mmlu_redux_professional_accounting_generative": {
+      "name": "mmlu_redux_professional_accounting_generative",
+      "alias": "professional_accounting",
+      "sample_len": 92,
+      "exact_match,default": 0.11956521739130435,
+      "exact_match_stderr,default": 0.034011855751554555
+    },
+    "mmlu_redux_professional_medicine_generative": {
+      "name": "mmlu_redux_professional_medicine_generative",
+      "alias": "professional_medicine",
+      "sample_len": 99,
+      "exact_match,default": 0.1111111111111111,
+      "exact_match_stderr,default": 0.03174603174603171
+    },
+    "mmlu_redux_virology_generative": {
+      "name": "mmlu_redux_virology_generative",
+      "alias": "virology",
+      "sample_len": 43,
+      "exact_match,default": 0.23255813953488372,
+      "exact_match_stderr,default": 0.0651874314629521
+    },
+    "mmlu_redux_econometrics_generative": {
+      "name": "mmlu_redux_econometrics_generative",
+      "alias": "econometrics",
+      "sample_len": 97,
+      "exact_match,default": 0.1958762886597938,
+      "exact_match_stderr,default": 0.040505756818303346
+    },
+    "mmlu_redux_high_school_geography_generative": {
+      "name": "mmlu_redux_high_school_geography_generative",
+      "alias": "high_school_geography",
+      "sample_len": 100,
+      "exact_match,default": 0.15,
+      "exact_match_stderr,default": 0.0358870281282637
+    },
+    "mmlu_redux_high_school_government_and_politics_generative": {
+      "name": "mmlu_redux_high_school_government_and_politics_generative",
+      "alias": "high_school_government_and_politics",
+      "sample_len": 100,
+      "exact_match,default": 0.19,
+      "exact_match_stderr,default": 0.03942772444036623
+    },
+    "mmlu_redux_high_school_macroeconomics_generative": {
+      "name": "mmlu_redux_high_school_macroeconomics_generative",
+      "alias": "high_school_macroeconomics",
+      "sample_len": 97,
+      "exact_match,default": 0.1134020618556701,
+      "exact_match_stderr,default": 0.032362213405218825
+    },
+    "mmlu_redux_high_school_microeconomics_generative": {
+      "name": "mmlu_redux_high_school_microeconomics_generative",
+      "alias": "high_school_microeconomics",
+      "sample_len": 98,
+      "exact_match,default": 0.22448979591836735,
+      "exact_match_stderr,default": 0.04236490079110509
+    },
+    "mmlu_redux_high_school_psychology_generative": {
+      "name": "mmlu_redux_high_school_psychology_generative",
+      "alias": "high_school_psychology",
+      "sample_len": 96,
+      "exact_match,default": 0.20833333333333334,
+      "exact_match_stderr,default": 0.04166666666666669
+    },
+    "mmlu_redux_human_sexuality_generative": {
+      "name": "mmlu_redux_human_sexuality_generative",
+      "alias": "human_sexuality",
+      "sample_len": 81,
+      "exact_match,default": 0.20987654320987653,
+      "exact_match_stderr,default": 0.04552861460391544
+    },
+    "mmlu_redux_professional_psychology_generative": {
+      "name": "mmlu_redux_professional_psychology_generative",
+      "alias": "professional_psychology",
+      "sample_len": 96,
+      "exact_match,default": 0.21875,
+      "exact_match_stderr,default": 0.04241380578364351
+    },
+    "mmlu_redux_public_relations_generative": {
+      "name": "mmlu_redux_public_relations_generative",
+      "alias": "public_relations",
+      "sample_len": 91,
+      "exact_match,default": 0.21978021978021978,
+      "exact_match_stderr,default": 0.043649726328985346
+    },
+    "mmlu_redux_security_studies_generative": {
+      "name": "mmlu_redux_security_studies_generative",
+      "alias": "security_studies",
+      "sample_len": 94,
+      "exact_match,default": 0.05319148936170213,
+      "exact_match_stderr,default": 0.023270765919160587
+    },
+    "mmlu_redux_sociology_generative": {
+      "name": "mmlu_redux_sociology_generative",
+      "alias": "sociology",
+      "sample_len": 98,
+      "exact_match,default": 0.2653061224489796,
+      "exact_match_stderr,default": 0.04482713462124481
+    },
+    "mmlu_redux_us_foreign_policy_generative": {
+      "name": "mmlu_redux_us_foreign_policy_generative",
+      "alias": "us_foreign_policy",
+      "sample_len": 99,
+      "exact_match,default": 0.25252525252525254,
+      "exact_match_stderr,default": 0.043887175543277195
+    },
+    "mmlu_redux_formal_logic_generative": {
+      "name": "mmlu_redux_formal_logic_generative",
+      "alias": "formal_logic",
+      "sample_len": 87,
+      "exact_match,default": 0.16091954022988506,
+      "exact_match_stderr,default": 0.039623877256794074
+    },
+    "mmlu_redux_high_school_european_history_generative": {
+      "name": "mmlu_redux_high_school_european_history_generative",
+      "alias": "high_school_european_history",
+      "sample_len": 91,
+      "exact_match,default": 0.01098901098901099,
+      "exact_match_stderr,default": 0.01098901098901098
+    },
+    "mmlu_redux_high_school_us_history_generative": {
+      "name": "mmlu_redux_high_school_us_history_generative",
+      "alias": "high_school_us_history",
+      "sample_len": 100,
+      "exact_match,default": 0.08,
+      "exact_match_stderr,default": 0.0272659924344291
+    },
+    "mmlu_redux_high_school_world_history_generative": {
+      "name": "mmlu_redux_high_school_world_history_generative",
+      "alias": "high_school_world_history",
+      "sample_len": 99,
+      "exact_match,default": 0.10101010101010101,
+      "exact_match_stderr,default": 0.03044014878748774
+    },
+    "mmlu_redux_international_law_generative": {
+      "name": "mmlu_redux_international_law_generative",
+      "alias": "international_law",
+      "sample_len": 95,
+      "exact_match,default": 0.18947368421052632,
+      "exact_match_stderr,default": 0.04041979281351402
+    },
+    "mmlu_redux_jurisprudence_generative": {
+      "name": "mmlu_redux_jurisprudence_generative",
+      "alias": "jurisprudence",
+      "sample_len": 99,
+      "exact_match,default": 0.20202020202020202,
+      "exact_match_stderr,default": 0.040558353023247305
+    },
+    "mmlu_redux_logical_fallacies_generative": {
+      "name": "mmlu_redux_logical_fallacies_generative",
+      "alias": "logical_fallacies",
+      "sample_len": 74,
+      "exact_match,default": 0.14864864864864866,
+      "exact_match_stderr,default": 0.04163642831779321
+    },
+    "mmlu_redux_moral_disputes_generative": {
+      "name": "mmlu_redux_moral_disputes_generative",
+      "alias": "moral_disputes",
+      "sample_len": 96,
+      "exact_match,default": 0.1875,
+      "exact_match_stderr,default": 0.040045204719824215
+    },
+    "mmlu_redux_moral_scenarios_generative": {
+      "name": "mmlu_redux_moral_scenarios_generative",
+      "alias": "moral_scenarios",
+      "sample_len": 97,
+      "exact_match,default": 0.1958762886597938,
+      "exact_match_stderr,default": 0.040505756818303346
+    },
+    "mmlu_redux_philosophy_generative": {
+      "name": "mmlu_redux_philosophy_generative",
+      "alias": "philosophy",
+      "sample_len": 89,
+      "exact_match,default": 0.1348314606741573,
+      "exact_match_stderr,default": 0.03640865560903294
+    },
+    "mmlu_redux_prehistory_generative": {
+      "name": "mmlu_redux_prehistory_generative",
+      "alias": "prehistory",
+      "sample_len": 100,
+      "exact_match,default": 0.16,
+      "exact_match_stderr,default": 0.03684529491774709
+    },
+    "mmlu_redux_professional_law_generative": {
+      "name": "mmlu_redux_professional_law_generative",
+      "alias": "professional_law",
+      "sample_len": 82,
+      "exact_match,default": 0.17073170731707318,
+      "exact_match_stderr,default": 0.04180826184428595
+    },
+    "mmlu_redux_world_religions_generative": {
+      "name": "mmlu_redux_world_religions_generative",
+      "alias": "world_religions",
+      "sample_len": 99,
+      "exact_match,default": 0.2828282828282828,
+      "exact_match_stderr,default": 0.04549461117008497
+    },
+    "mmlu_redux_generative::stem": {
+      "alias": "mmlu_redux_generative::stem",
+      "name": "mmlu_redux_generative::stem",
+      "sample_len": 1813,
+      "exact_match,default": 0.1527854384997242,
+      "exact_match_stderr,default": 0.008404235850282629,
+      "sample_count": {
+        "exact_match,default": 1813
+      }
+    },
+    "mmlu_redux_generative::other": {
+      "alias": "mmlu_redux_generative::other",
+      "name": "mmlu_redux_generative::other",
+      "sample_len": 1162,
+      "exact_match,default": 0.2082616179001721,
+      "exact_match_stderr,default": 0.011829557419786463,
+      "sample_count": {
+        "exact_match,default": 1162
+      }
+    },
+    "mmlu_redux_generative::social sciences": {
+      "alias": "mmlu_redux_generative::social sciences",
+      "name": "mmlu_redux_generative::social sciences",
+      "sample_len": 1147,
+      "exact_match,default": 0.1918047079337402,
+      "exact_match_stderr,default": 0.011562024766635344,
+      "sample_count": {
+        "exact_match,default": 1147
+      }
+    },
+    "mmlu_redux_generative::humanities": {
+      "alias": "mmlu_redux_generative::humanities",
+      "name": "mmlu_redux_generative::humanities",
+      "sample_len": 1208,
+      "exact_match,default": 0.1564569536423841,
+      "exact_match_stderr,default": 0.01034257312355374,
+      "sample_count": {
+        "exact_match,default": 1208
+      }
+    },
+    "mmlu_redux_generative": {
+      "alias": "mmlu_redux (generative)",
+      "name": "mmlu_redux_generative",
+      "sample_len": 5330,
+      "exact_match,default": 0.17410881801125705,
+      "exact_match_stderr,default": 0.0051486056751757795,
+      "sample_count": {
+        "exact_match,default": 5330
+      }
+    }
+  },
+  "groups": {
+    "mmlu_redux_generative::stem": {
+      "alias": "mmlu_redux_generative::stem",
+      "name": "mmlu_redux_generative::stem",
+      "sample_len": 1813,
+      "exact_match,default": 0.1527854384997242,
+      "exact_match_stderr,default": 0.008404235850282629,
+      "sample_count": {
+        "exact_match,default": 1813
+      }
+    },
+    "mmlu_redux_generative::other": {
+      "alias": "mmlu_redux_generative::other",
+      "name": "mmlu_redux_generative::other",
+      "sample_len": 1162,
+      "exact_match,default": 0.2082616179001721,
+      "exact_match_stderr,default": 0.011829557419786463,
+      "sample_count": {
+        "exact_match,default": 1162
+      }
+    },
+    "mmlu_redux_generative::social sciences": {
+      "alias": "mmlu_redux_generative::social sciences",
+      "name": "mmlu_redux_generative::social sciences",
+      "sample_len": 1147,
+      "exact_match,default": 0.1918047079337402,
+      "exact_match_stderr,default": 0.011562024766635344,
+      "sample_count": {
+        "exact_match,default": 1147
+      }
+    },
+    "mmlu_redux_generative::humanities": {
+      "alias": "mmlu_redux_generative::humanities",
+      "name": "mmlu_redux_generative::humanities",
+      "sample_len": 1208,
+      "exact_match,default": 0.1564569536423841,
+      "exact_match_stderr,default": 0.01034257312355374,
+      "sample_count": {
+        "exact_match,default": 1208
+      }
+    },
+    "mmlu_redux_generative": {
+      "alias": "mmlu_redux (generative)",
+      "name": "mmlu_redux_generative",
+      "sample_len": 5330,
+      "exact_match,default": 0.17410881801125705,
+      "exact_match_stderr,default": 0.0051486056751757795,
+      "sample_count": {
+        "exact_match,default": 5330
+      }
+    }
+  },
+  "group_subtasks": {
+    "mmlu_redux_generative": [
+      "mmlu_redux_generative::stem",
+      "mmlu_redux_generative::other",
+      "mmlu_redux_generative::social sciences",
+      "mmlu_redux_generative::humanities"
+    ],
+    "mmlu_redux_generative::stem": [
+      "mmlu_redux_abstract_algebra_generative",
+      "mmlu_redux_anatomy_generative",
+      "mmlu_redux_astronomy_generative",
+      "mmlu_redux_college_biology_generative",
+      "mmlu_redux_college_chemistry_generative",
+      "mmlu_redux_college_computer_science_generative",
+      "mmlu_redux_college_mathematics_generative",
+      "mmlu_redux_college_physics_generative",
+      "mmlu_redux_computer_security_generative",
+      "mmlu_redux_conceptual_physics_generative",
+      "mmlu_redux_electrical_engineering_generative",
+      "mmlu_redux_elementary_mathematics_generative",
+      "mmlu_redux_high_school_biology_generative",
+      "mmlu_redux_high_school_chemistry_generative",
+      "mmlu_redux_high_school_computer_science_generative",
+      "mmlu_redux_high_school_mathematics_generative",
+      "mmlu_redux_high_school_physics_generative",
+      "mmlu_redux_high_school_statistics_generative",
+      "mmlu_redux_machine_learning_generative"
+    ],
+    "mmlu_redux_generative::other": [
+      "mmlu_redux_business_ethics_generative",
+      "mmlu_redux_clinical_knowledge_generative",
+      "mmlu_redux_college_medicine_generative",
+      "mmlu_redux_global_facts_generative",
+      "mmlu_redux_human_aging_generative",
+      "mmlu_redux_management_generative",
+      "mmlu_redux_marketing_generative",
+      "mmlu_redux_medical_genetics_generative",
+      "mmlu_redux_miscellaneous_generative",
+      "mmlu_redux_nutrition_generative",
+      "mmlu_redux_professional_accounting_generative",
+      "mmlu_redux_professional_medicine_generative",
+      "mmlu_redux_virology_generative"
+    ],
+    "mmlu_redux_generative::social sciences": [
+      "mmlu_redux_econometrics_generative",
+      "mmlu_redux_high_school_geography_generative",
+      "mmlu_redux_high_school_government_and_politics_generative",
+      "mmlu_redux_high_school_macroeconomics_generative",
+      "mmlu_redux_high_school_microeconomics_generative",
+      "mmlu_redux_high_school_psychology_generative",
+      "mmlu_redux_human_sexuality_generative",
+      "mmlu_redux_professional_psychology_generative",
+      "mmlu_redux_public_relations_generative",
+      "mmlu_redux_security_studies_generative",
+      "mmlu_redux_sociology_generative",
+      "mmlu_redux_us_foreign_policy_generative"
+    ],
+    "mmlu_redux_generative::humanities": [
+      "mmlu_redux_formal_logic_generative",
+      "mmlu_redux_high_school_european_history_generative",
+      "mmlu_redux_high_school_us_history_generative",
+      "mmlu_redux_high_school_world_history_generative",
+      "mmlu_redux_international_law_generative",
+      "mmlu_redux_jurisprudence_generative",
+      "mmlu_redux_logical_fallacies_generative",
+      "mmlu_redux_moral_disputes_generative",
+      "mmlu_redux_moral_scenarios_generative",
+      "mmlu_redux_philosophy_generative",
+      "mmlu_redux_prehistory_generative",
+      "mmlu_redux_professional_law_generative",
+      "mmlu_redux_world_religions_generative"
+    ]
+  },
+  "configs": {
+    "mmlu_redux_abstract_algebra_generative": {
+      "task": "mmlu_redux_abstract_algebra_generative",
+      "task_alias": "abstract_algebra",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "abstract_algebra",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about abstract algebra.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_abstract_algebra.yaml"
+      }
+    },
+    "mmlu_redux_anatomy_generative": {
+      "task": "mmlu_redux_anatomy_generative",
+      "task_alias": "anatomy",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "anatomy",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about anatomy.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_anatomy.yaml"
+      }
+    },
+    "mmlu_redux_astronomy_generative": {
+      "task": "mmlu_redux_astronomy_generative",
+      "task_alias": "astronomy",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "astronomy",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about astronomy.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_astronomy.yaml"
+      }
+    },
+    "mmlu_redux_business_ethics_generative": {
+      "task": "mmlu_redux_business_ethics_generative",
+      "task_alias": "business_ethics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "business_ethics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about business ethics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_business_ethics.yaml"
+      }
+    },
+    "mmlu_redux_clinical_knowledge_generative": {
+      "task": "mmlu_redux_clinical_knowledge_generative",
+      "task_alias": "clinical_knowledge",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "clinical_knowledge",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about clinical knowledge.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_clinical_knowledge.yaml"
+      }
+    },
+    "mmlu_redux_college_biology_generative": {
+      "task": "mmlu_redux_college_biology_generative",
+      "task_alias": "college_biology",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "college_biology",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about college biology.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_college_biology.yaml"
+      }
+    },
+    "mmlu_redux_college_chemistry_generative": {
+      "task": "mmlu_redux_college_chemistry_generative",
+      "task_alias": "college_chemistry",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "college_chemistry",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about college chemistry.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_college_chemistry.yaml"
+      }
+    },
+    "mmlu_redux_college_computer_science_generative": {
+      "task": "mmlu_redux_college_computer_science_generative",
+      "task_alias": "college_computer_science",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "college_computer_science",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about college computer science.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_college_computer_science.yaml"
+      }
+    },
+    "mmlu_redux_college_mathematics_generative": {
+      "task": "mmlu_redux_college_mathematics_generative",
+      "task_alias": "college_mathematics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "college_mathematics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about college mathematics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_college_mathematics.yaml"
+      }
+    },
+    "mmlu_redux_college_medicine_generative": {
+      "task": "mmlu_redux_college_medicine_generative",
+      "task_alias": "college_medicine",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "college_medicine",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about college medicine.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_college_medicine.yaml"
+      }
+    },
+    "mmlu_redux_college_physics_generative": {
+      "task": "mmlu_redux_college_physics_generative",
+      "task_alias": "college_physics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "college_physics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about college physics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_college_physics.yaml"
+      }
+    },
+    "mmlu_redux_computer_security_generative": {
+      "task": "mmlu_redux_computer_security_generative",
+      "task_alias": "computer_security",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "computer_security",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about computer security.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_computer_security.yaml"
+      }
+    },
+    "mmlu_redux_conceptual_physics_generative": {
+      "task": "mmlu_redux_conceptual_physics_generative",
+      "task_alias": "conceptual_physics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "conceptual_physics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about conceptual physics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_conceptual_physics.yaml"
+      }
+    },
+    "mmlu_redux_econometrics_generative": {
+      "task": "mmlu_redux_econometrics_generative",
+      "task_alias": "econometrics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "econometrics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about econometrics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_econometrics.yaml"
+      }
+    },
+    "mmlu_redux_electrical_engineering_generative": {
+      "task": "mmlu_redux_electrical_engineering_generative",
+      "task_alias": "electrical_engineering",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "electrical_engineering",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about electrical engineering.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_electrical_engineering.yaml"
+      }
+    },
+    "mmlu_redux_elementary_mathematics_generative": {
+      "task": "mmlu_redux_elementary_mathematics_generative",
+      "task_alias": "elementary_mathematics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "elementary_mathematics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about elementary mathematics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_elementary_mathematics.yaml"
+      }
+    },
+    "mmlu_redux_formal_logic_generative": {
+      "task": "mmlu_redux_formal_logic_generative",
+      "task_alias": "formal_logic",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "formal_logic",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about formal logic.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_formal_logic.yaml"
+      }
+    },
+    "mmlu_redux_global_facts_generative": {
+      "task": "mmlu_redux_global_facts_generative",
+      "task_alias": "global_facts",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "global_facts",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about global facts.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_global_facts.yaml"
+      }
+    },
+    "mmlu_redux_high_school_biology_generative": {
+      "task": "mmlu_redux_high_school_biology_generative",
+      "task_alias": "high_school_biology",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_biology",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school biology.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_biology.yaml"
+      }
+    },
+    "mmlu_redux_high_school_chemistry_generative": {
+      "task": "mmlu_redux_high_school_chemistry_generative",
+      "task_alias": "high_school_chemistry",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_chemistry",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school chemistry.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_chemistry.yaml"
+      }
+    },
+    "mmlu_redux_high_school_computer_science_generative": {
+      "task": "mmlu_redux_high_school_computer_science_generative",
+      "task_alias": "high_school_computer_science",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_computer_science",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school computer science.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_computer_science.yaml"
+      }
+    },
+    "mmlu_redux_high_school_european_history_generative": {
+      "task": "mmlu_redux_high_school_european_history_generative",
+      "task_alias": "high_school_european_history",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_european_history",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school european history.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_european_history.yaml"
+      }
+    },
+    "mmlu_redux_high_school_geography_generative": {
+      "task": "mmlu_redux_high_school_geography_generative",
+      "task_alias": "high_school_geography",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_geography",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school geography.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_geography.yaml"
+      }
+    },
+    "mmlu_redux_high_school_government_and_politics_generative": {
+      "task": "mmlu_redux_high_school_government_and_politics_generative",
+      "task_alias": "high_school_government_and_politics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_government_and_politics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school government and politics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_government_and_politics.yaml"
+      }
+    },
+    "mmlu_redux_high_school_macroeconomics_generative": {
+      "task": "mmlu_redux_high_school_macroeconomics_generative",
+      "task_alias": "high_school_macroeconomics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_macroeconomics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school macroeconomics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_macroeconomics.yaml"
+      }
+    },
+    "mmlu_redux_high_school_mathematics_generative": {
+      "task": "mmlu_redux_high_school_mathematics_generative",
+      "task_alias": "high_school_mathematics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_mathematics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school mathematics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_mathematics.yaml"
+      }
+    },
+    "mmlu_redux_high_school_microeconomics_generative": {
+      "task": "mmlu_redux_high_school_microeconomics_generative",
+      "task_alias": "high_school_microeconomics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_microeconomics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school microeconomics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_microeconomics.yaml"
+      }
+    },
+    "mmlu_redux_high_school_physics_generative": {
+      "task": "mmlu_redux_high_school_physics_generative",
+      "task_alias": "high_school_physics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_physics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school physics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_physics.yaml"
+      }
+    },
+    "mmlu_redux_high_school_psychology_generative": {
+      "task": "mmlu_redux_high_school_psychology_generative",
+      "task_alias": "high_school_psychology",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_psychology",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school psychology.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_psychology.yaml"
+      }
+    },
+    "mmlu_redux_high_school_statistics_generative": {
+      "task": "mmlu_redux_high_school_statistics_generative",
+      "task_alias": "high_school_statistics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_statistics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school statistics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_statistics.yaml"
+      }
+    },
+    "mmlu_redux_high_school_us_history_generative": {
+      "task": "mmlu_redux_high_school_us_history_generative",
+      "task_alias": "high_school_us_history",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_us_history",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school us history.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_us_history.yaml"
+      }
+    },
+    "mmlu_redux_high_school_world_history_generative": {
+      "task": "mmlu_redux_high_school_world_history_generative",
+      "task_alias": "high_school_world_history",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "high_school_world_history",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about high school world history.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_high_school_world_history.yaml"
+      }
+    },
+    "mmlu_redux_human_aging_generative": {
+      "task": "mmlu_redux_human_aging_generative",
+      "task_alias": "human_aging",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "human_aging",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about human aging.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_human_aging.yaml"
+      }
+    },
+    "mmlu_redux_human_sexuality_generative": {
+      "task": "mmlu_redux_human_sexuality_generative",
+      "task_alias": "human_sexuality",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "human_sexuality",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about human sexuality.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_human_sexuality.yaml"
+      }
+    },
+    "mmlu_redux_international_law_generative": {
+      "task": "mmlu_redux_international_law_generative",
+      "task_alias": "international_law",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "international_law",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about international law.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_international_law.yaml"
+      }
+    },
+    "mmlu_redux_jurisprudence_generative": {
+      "task": "mmlu_redux_jurisprudence_generative",
+      "task_alias": "jurisprudence",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "jurisprudence",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about jurisprudence.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_jurisprudence.yaml"
+      }
+    },
+    "mmlu_redux_logical_fallacies_generative": {
+      "task": "mmlu_redux_logical_fallacies_generative",
+      "task_alias": "logical_fallacies",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "logical_fallacies",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about logical fallacies.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_logical_fallacies.yaml"
+      }
+    },
+    "mmlu_redux_machine_learning_generative": {
+      "task": "mmlu_redux_machine_learning_generative",
+      "task_alias": "machine_learning",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "machine_learning",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about machine learning.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_machine_learning.yaml"
+      }
+    },
+    "mmlu_redux_management_generative": {
+      "task": "mmlu_redux_management_generative",
+      "task_alias": "management",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "management",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about management.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_management.yaml"
+      }
+    },
+    "mmlu_redux_marketing_generative": {
+      "task": "mmlu_redux_marketing_generative",
+      "task_alias": "marketing",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "marketing",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about marketing.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_marketing.yaml"
+      }
+    },
+    "mmlu_redux_medical_genetics_generative": {
+      "task": "mmlu_redux_medical_genetics_generative",
+      "task_alias": "medical_genetics",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "medical_genetics",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about medical genetics.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_medical_genetics.yaml"
+      }
+    },
+    "mmlu_redux_miscellaneous_generative": {
+      "task": "mmlu_redux_miscellaneous_generative",
+      "task_alias": "miscellaneous",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "miscellaneous",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about miscellaneous.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_miscellaneous.yaml"
+      }
+    },
+    "mmlu_redux_moral_disputes_generative": {
+      "task": "mmlu_redux_moral_disputes_generative",
+      "task_alias": "moral_disputes",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "moral_disputes",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about moral disputes.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_moral_disputes.yaml"
+      }
+    },
+    "mmlu_redux_moral_scenarios_generative": {
+      "task": "mmlu_redux_moral_scenarios_generative",
+      "task_alias": "moral_scenarios",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "moral_scenarios",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about moral scenarios.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_moral_scenarios.yaml"
+      }
+    },
+    "mmlu_redux_nutrition_generative": {
+      "task": "mmlu_redux_nutrition_generative",
+      "task_alias": "nutrition",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "nutrition",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about nutrition.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_nutrition.yaml"
+      }
+    },
+    "mmlu_redux_philosophy_generative": {
+      "task": "mmlu_redux_philosophy_generative",
+      "task_alias": "philosophy",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "philosophy",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about philosophy.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_philosophy.yaml"
+      }
+    },
+    "mmlu_redux_prehistory_generative": {
+      "task": "mmlu_redux_prehistory_generative",
+      "task_alias": "prehistory",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "prehistory",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about prehistory.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_prehistory.yaml"
+      }
+    },
+    "mmlu_redux_professional_accounting_generative": {
+      "task": "mmlu_redux_professional_accounting_generative",
+      "task_alias": "professional_accounting",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "professional_accounting",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about professional accounting.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_professional_accounting.yaml"
+      }
+    },
+    "mmlu_redux_professional_law_generative": {
+      "task": "mmlu_redux_professional_law_generative",
+      "task_alias": "professional_law",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "professional_law",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about professional law.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_professional_law.yaml"
+      }
+    },
+    "mmlu_redux_professional_medicine_generative": {
+      "task": "mmlu_redux_professional_medicine_generative",
+      "task_alias": "professional_medicine",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "professional_medicine",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about professional medicine.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_professional_medicine.yaml"
+      }
+    },
+    "mmlu_redux_professional_psychology_generative": {
+      "task": "mmlu_redux_professional_psychology_generative",
+      "task_alias": "professional_psychology",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "professional_psychology",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about professional psychology.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_professional_psychology.yaml"
+      }
+    },
+    "mmlu_redux_public_relations_generative": {
+      "task": "mmlu_redux_public_relations_generative",
+      "task_alias": "public_relations",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "public_relations",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about public relations.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_public_relations.yaml"
+      }
+    },
+    "mmlu_redux_security_studies_generative": {
+      "task": "mmlu_redux_security_studies_generative",
+      "task_alias": "security_studies",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "security_studies",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about security studies.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_security_studies.yaml"
+      }
+    },
+    "mmlu_redux_sociology_generative": {
+      "task": "mmlu_redux_sociology_generative",
+      "task_alias": "sociology",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "sociology",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about sociology.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_sociology.yaml"
+      }
+    },
+    "mmlu_redux_us_foreign_policy_generative": {
+      "task": "mmlu_redux_us_foreign_policy_generative",
+      "task_alias": "us_foreign_policy",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "us_foreign_policy",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about us foreign policy.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_us_foreign_policy.yaml"
+      }
+    },
+    "mmlu_redux_virology_generative": {
+      "task": "mmlu_redux_virology_generative",
+      "task_alias": "virology",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "virology",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about virology.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_virology.yaml"
+      }
+    },
+    "mmlu_redux_world_religions_generative": {
+      "task": "mmlu_redux_world_religions_generative",
+      "task_alias": "world_religions",
+      "dataset_path": "fxmarty/mmlu-redux-2.0-ok",
+      "dataset_name": "world_religions",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+      "doc_to_target": "{{['A','B','C','D'][answer]}}",
+      "unsafe_code": false,
+      "description": "The following are multiple choice questions (with answers) about world religions.\n\n",
+      "target_delimiter": ":",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nPlease respond with the correct letter (A, B, C or D) without any additional comments, only the correct letter:",
+        "doc_to_choice": null,
+        "doc_to_target": "{{['A','B','C','D'][answer]}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": ":"
+      },
+      "num_fewshot": 2,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "ignore_case": true,
+          "ignore_punctuation": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "</s>"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "default",
+          "filter": [
+            {
+              "function": "regex",
+              "regex_pattern": "([ABCD])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 4.0,
+        "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+        "config_source": "/afs-c-mtc/gongruihao/lm-evaluation-harness/lm_eval/tasks/mmlu-redux/generative/mmlu_world_religions.yaml"
+      }
+    }
+  },
+  "versions": {
+    "mmlu_redux_abstract_algebra_generative": 4.0,
+    "mmlu_redux_anatomy_generative": 4.0,
+    "mmlu_redux_astronomy_generative": 4.0,
+    "mmlu_redux_business_ethics_generative": 4.0,
+    "mmlu_redux_clinical_knowledge_generative": 4.0,
+    "mmlu_redux_college_biology_generative": 4.0,
+    "mmlu_redux_college_chemistry_generative": 4.0,
+    "mmlu_redux_college_computer_science_generative": 4.0,
+    "mmlu_redux_college_mathematics_generative": 4.0,
+    "mmlu_redux_college_medicine_generative": 4.0,
+    "mmlu_redux_college_physics_generative": 4.0,
+    "mmlu_redux_computer_security_generative": 4.0,
+    "mmlu_redux_conceptual_physics_generative": 4.0,
+    "mmlu_redux_econometrics_generative": 4.0,
+    "mmlu_redux_electrical_engineering_generative": 4.0,
+    "mmlu_redux_elementary_mathematics_generative": 4.0,
+    "mmlu_redux_formal_logic_generative": 4.0,
+    "mmlu_redux_generative": "4",
+    "mmlu_redux_generative::humanities": "N/A",
+    "mmlu_redux_generative::other": "N/A",
+    "mmlu_redux_generative::social sciences": "N/A",
+    "mmlu_redux_generative::stem": "N/A",
+    "mmlu_redux_global_facts_generative": 4.0,
+    "mmlu_redux_high_school_biology_generative": 4.0,
+    "mmlu_redux_high_school_chemistry_generative": 4.0,
+    "mmlu_redux_high_school_computer_science_generative": 4.0,
+    "mmlu_redux_high_school_european_history_generative": 4.0,
+    "mmlu_redux_high_school_geography_generative": 4.0,
+    "mmlu_redux_high_school_government_and_politics_generative": 4.0,
+    "mmlu_redux_high_school_macroeconomics_generative": 4.0,
+    "mmlu_redux_high_school_mathematics_generative": 4.0,
+    "mmlu_redux_high_school_microeconomics_generative": 4.0,
+    "mmlu_redux_high_school_physics_generative": 4.0,
+    "mmlu_redux_high_school_psychology_generative": 4.0,
+    "mmlu_redux_high_school_statistics_generative": 4.0,
+    "mmlu_redux_high_school_us_history_generative": 4.0,
+    "mmlu_redux_high_school_world_history_generative": 4.0,
+    "mmlu_redux_human_aging_generative": 4.0,
+    "mmlu_redux_human_sexuality_generative": 4.0,
+    "mmlu_redux_international_law_generative": 4.0,
+    "mmlu_redux_jurisprudence_generative": 4.0,
+    "mmlu_redux_logical_fallacies_generative": 4.0,
+    "mmlu_redux_machine_learning_generative": 4.0,
+    "mmlu_redux_management_generative": 4.0,
+    "mmlu_redux_marketing_generative": 4.0,
+    "mmlu_redux_medical_genetics_generative": 4.0,
+    "mmlu_redux_miscellaneous_generative": 4.0,
+    "mmlu_redux_moral_disputes_generative": 4.0,
+    "mmlu_redux_moral_scenarios_generative": 4.0,
+    "mmlu_redux_nutrition_generative": 4.0,
+    "mmlu_redux_philosophy_generative": 4.0,
+    "mmlu_redux_prehistory_generative": 4.0,
+    "mmlu_redux_professional_accounting_generative": 4.0,
+    "mmlu_redux_professional_law_generative": 4.0,
+    "mmlu_redux_professional_medicine_generative": 4.0,
+    "mmlu_redux_professional_psychology_generative": 4.0,
+    "mmlu_redux_public_relations_generative": 4.0,
+    "mmlu_redux_security_studies_generative": 4.0,
+    "mmlu_redux_sociology_generative": 4.0,
+    "mmlu_redux_us_foreign_policy_generative": 4.0,
+    "mmlu_redux_virology_generative": 4.0,
+    "mmlu_redux_world_religions_generative": 4.0
+  },
+  "n-shot": {
+    "mmlu_redux_abstract_algebra_generative": 2,
+    "mmlu_redux_anatomy_generative": 2,
+    "mmlu_redux_astronomy_generative": 2,
+    "mmlu_redux_business_ethics_generative": 2,
+    "mmlu_redux_clinical_knowledge_generative": 2,
+    "mmlu_redux_college_biology_generative": 2,
+    "mmlu_redux_college_chemistry_generative": 2,
+    "mmlu_redux_college_computer_science_generative": 2,
+    "mmlu_redux_college_mathematics_generative": 2,
+    "mmlu_redux_college_medicine_generative": 2,
+    "mmlu_redux_college_physics_generative": 2,
+    "mmlu_redux_computer_security_generative": 2,
+    "mmlu_redux_conceptual_physics_generative": 2,
+    "mmlu_redux_econometrics_generative": 2,
+    "mmlu_redux_electrical_engineering_generative": 2,
+    "mmlu_redux_elementary_mathematics_generative": 2,
+    "mmlu_redux_formal_logic_generative": 2,
+    "mmlu_redux_generative::humanities": 2,
+    "mmlu_redux_generative::other": 2,
+    "mmlu_redux_generative::social sciences": 2,
+    "mmlu_redux_generative::stem": 2,
+    "mmlu_redux_global_facts_generative": 2,
+    "mmlu_redux_high_school_biology_generative": 2,
+    "mmlu_redux_high_school_chemistry_generative": 2,
+    "mmlu_redux_high_school_computer_science_generative": 2,
+    "mmlu_redux_high_school_european_history_generative": 2,
+    "mmlu_redux_high_school_geography_generative": 2,
+    "mmlu_redux_high_school_government_and_politics_generative": 2,
+    "mmlu_redux_high_school_macroeconomics_generative": 2,
+    "mmlu_redux_high_school_mathematics_generative": 2,
+    "mmlu_redux_high_school_microeconomics_generative": 2,
+    "mmlu_redux_high_school_physics_generative": 2,
+    "mmlu_redux_high_school_psychology_generative": 2,
+    "mmlu_redux_high_school_statistics_generative": 2,
+    "mmlu_redux_high_school_us_history_generative": 2,
+    "mmlu_redux_high_school_world_history_generative": 2,
+    "mmlu_redux_human_aging_generative": 2,
+    "mmlu_redux_human_sexuality_generative": 2,
+    "mmlu_redux_international_law_generative": 2,
+    "mmlu_redux_jurisprudence_generative": 2,
+    "mmlu_redux_logical_fallacies_generative": 2,
+    "mmlu_redux_machine_learning_generative": 2,
+    "mmlu_redux_management_generative": 2,
+    "mmlu_redux_marketing_generative": 2,
+    "mmlu_redux_medical_genetics_generative": 2,
+    "mmlu_redux_miscellaneous_generative": 2,
+    "mmlu_redux_moral_disputes_generative": 2,
+    "mmlu_redux_moral_scenarios_generative": 2,
+    "mmlu_redux_nutrition_generative": 2,
+    "mmlu_redux_philosophy_generative": 2,
+    "mmlu_redux_prehistory_generative": 2,
+    "mmlu_redux_professional_accounting_generative": 2,
+    "mmlu_redux_professional_law_generative": 2,
+    "mmlu_redux_professional_medicine_generative": 2,
+    "mmlu_redux_professional_psychology_generative": 2,
+    "mmlu_redux_public_relations_generative": 2,
+    "mmlu_redux_security_studies_generative": 2,
+    "mmlu_redux_sociology_generative": 2,
+    "mmlu_redux_us_foreign_policy_generative": 2,
+    "mmlu_redux_virology_generative": 2,
+    "mmlu_redux_world_religions_generative": 2
+  },
+  "higher_is_better": {
+    "mmlu_redux_abstract_algebra_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_anatomy_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_astronomy_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_business_ethics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_clinical_knowledge_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_college_biology_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_college_chemistry_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_college_computer_science_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_college_mathematics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_college_medicine_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_college_physics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_computer_security_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_conceptual_physics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_econometrics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_electrical_engineering_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_elementary_mathematics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_formal_logic_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_generative::humanities": {
+      "exact_match": true
+    },
+    "mmlu_redux_generative::other": {
+      "exact_match": true
+    },
+    "mmlu_redux_generative::social sciences": {
+      "exact_match": true
+    },
+    "mmlu_redux_generative::stem": {
+      "exact_match": true
+    },
+    "mmlu_redux_global_facts_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_biology_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_chemistry_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_computer_science_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_european_history_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_geography_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_government_and_politics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_macroeconomics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_mathematics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_microeconomics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_physics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_psychology_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_statistics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_us_history_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_high_school_world_history_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_human_aging_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_human_sexuality_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_international_law_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_jurisprudence_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_logical_fallacies_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_machine_learning_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_management_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_marketing_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_medical_genetics_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_miscellaneous_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_moral_disputes_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_moral_scenarios_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_nutrition_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_philosophy_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_prehistory_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_professional_accounting_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_professional_law_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_professional_medicine_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_professional_psychology_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_public_relations_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_security_studies_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_sociology_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_us_foreign_policy_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_virology_generative": {
+      "exact_match": true
+    },
+    "mmlu_redux_world_religions_generative": {
+      "exact_match": true
+    }
+  },
+  "n-samples": {
+    "mmlu_redux_abstract_algebra_generative": {
+      "original": 89,
+      "effective": 89
+    },
+    "mmlu_redux_anatomy_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_astronomy_generative": {
+      "original": 94,
+      "effective": 94
+    },
+    "mmlu_redux_college_biology_generative": {
+      "original": 98,
+      "effective": 98
+    },
+    "mmlu_redux_college_chemistry_generative": {
+      "original": 75,
+      "effective": 75
+    },
+    "mmlu_redux_college_computer_science_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_college_mathematics_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_college_physics_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_computer_security_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_conceptual_physics_generative": {
+      "original": 92,
+      "effective": 92
+    },
+    "mmlu_redux_electrical_engineering_generative": {
+      "original": 98,
+      "effective": 98
+    },
+    "mmlu_redux_elementary_mathematics_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_high_school_biology_generative": {
+      "original": 95,
+      "effective": 95
+    },
+    "mmlu_redux_high_school_chemistry_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_high_school_computer_science_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_high_school_mathematics_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_high_school_physics_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_high_school_statistics_generative": {
+      "original": 98,
+      "effective": 98
+    },
+    "mmlu_redux_machine_learning_generative": {
+      "original": 89,
+      "effective": 89
+    },
+    "mmlu_redux_business_ethics_generative": {
+      "original": 85,
+      "effective": 85
+    },
+    "mmlu_redux_clinical_knowledge_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_college_medicine_generative": {
+      "original": 87,
+      "effective": 87
+    },
+    "mmlu_redux_global_facts_generative": {
+      "original": 88,
+      "effective": 88
+    },
+    "mmlu_redux_human_aging_generative": {
+      "original": 87,
+      "effective": 87
+    },
+    "mmlu_redux_management_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_marketing_generative": {
+      "original": 96,
+      "effective": 96
+    },
+    "mmlu_redux_medical_genetics_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_miscellaneous_generative": {
+      "original": 90,
+      "effective": 90
+    },
+    "mmlu_redux_nutrition_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_professional_accounting_generative": {
+      "original": 92,
+      "effective": 92
+    },
+    "mmlu_redux_professional_medicine_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_virology_generative": {
+      "original": 43,
+      "effective": 43
+    },
+    "mmlu_redux_econometrics_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_high_school_geography_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_high_school_government_and_politics_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_high_school_macroeconomics_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_high_school_microeconomics_generative": {
+      "original": 98,
+      "effective": 98
+    },
+    "mmlu_redux_high_school_psychology_generative": {
+      "original": 96,
+      "effective": 96
+    },
+    "mmlu_redux_human_sexuality_generative": {
+      "original": 81,
+      "effective": 81
+    },
+    "mmlu_redux_professional_psychology_generative": {
+      "original": 96,
+      "effective": 96
+    },
+    "mmlu_redux_public_relations_generative": {
+      "original": 91,
+      "effective": 91
+    },
+    "mmlu_redux_security_studies_generative": {
+      "original": 94,
+      "effective": 94
+    },
+    "mmlu_redux_sociology_generative": {
+      "original": 98,
+      "effective": 98
+    },
+    "mmlu_redux_us_foreign_policy_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_formal_logic_generative": {
+      "original": 87,
+      "effective": 87
+    },
+    "mmlu_redux_high_school_european_history_generative": {
+      "original": 91,
+      "effective": 91
+    },
+    "mmlu_redux_high_school_us_history_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_high_school_world_history_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_international_law_generative": {
+      "original": 95,
+      "effective": 95
+    },
+    "mmlu_redux_jurisprudence_generative": {
+      "original": 99,
+      "effective": 99
+    },
+    "mmlu_redux_logical_fallacies_generative": {
+      "original": 74,
+      "effective": 74
+    },
+    "mmlu_redux_moral_disputes_generative": {
+      "original": 96,
+      "effective": 96
+    },
+    "mmlu_redux_moral_scenarios_generative": {
+      "original": 97,
+      "effective": 97
+    },
+    "mmlu_redux_philosophy_generative": {
+      "original": 89,
+      "effective": 89
+    },
+    "mmlu_redux_prehistory_generative": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_redux_professional_law_generative": {
+      "original": 82,
+      "effective": 82
+    },
+    "mmlu_redux_world_religions_generative": {
+      "original": 99,
+      "effective": 99
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": {
+      "pretrained": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline"
+    },
+    "model_num_parameters": 8030261248,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "",
+    "batch_size": "1",
+    "batch_sizes": [],
+    "device": "npu:0",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {},
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": "v0.4.10-25-ga6c36ed9",
+  "date": 1772413504.1826603,
+  "pretty_env_info": "PyTorch version: 2.5.1+cpu\nIs debug build: False\nCUDA used to build PyTorch: None\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 22.04.5 LTS (x86_64)\nGCC version: (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nClang version: Could not collect\nCMake version: version 3.22.1\nLibc version: glibc-2.35\n\nPython version: 3.11.13 (main, Jul 26 2025, 07:28:35) [GCC 11.4.0] (64-bit runtime)\nPython platform: Linux-5.10.0-153.12.0.92.oe2203sp2.x86_64-x86_64-with-glibc2.35\nIs CUDA available: False\nCUDA runtime version: No CUDA\nCUDA_MODULE_LOADING set to: N/A\nGPU models and configuration: No CUDA\nNvidia driver version: No CUDA\ncuDNN version: No CUDA\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nArchitecture:                    x86_64\nCPU op-mode(s):                  32-bit, 64-bit\nAddress sizes:                   46 bits physical, 57 bits virtual\nByte Order:                      Little Endian\nCPU(s):                          128\nOn-line CPU(s) list:             0-127\nVendor ID:                       GenuineIntel\nModel name:                      Intel(R) Xeon(R) Platinum 8462Y+\nCPU family:                      6\nModel:                           143\nThread(s) per core:              2\nCore(s) per socket:              32\nSocket(s):                       2\nStepping:                        8\nCPU max MHz:                     4100.0000\nCPU min MHz:                     800.0000\nBogoMIPS:                        5600.00\nFlags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 invpcid_single intel_ppin cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves xfd cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect avx_vnni avx512_bf16 wbnoinvd dtherm ida arat pln pts hwp hwp_act_window hwp_epp hwp_pkg_req hfi avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid bus_lock_detect cldemote movdiri movdir64b enqcmd fsrm md_clear serialize tsxldtrk pconfig arch_lbr amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities\nVirtualization:                  VT-x\nL1d cache:                       3 MiB (64 instances)\nL1i cache:                       2 MiB (64 instances)\nL2 cache:                        128 MiB (64 instances)\nL3 cache:                        120 MiB (2 instances)\nNUMA node(s):                    2\nNUMA node0 CPU(s):               0-31,64-95\nNUMA node1 CPU(s):               32-63,96-127\nVulnerability Itlb multihit:     Not affected\nVulnerability L1tf:              Not affected\nVulnerability Mds:               Not affected\nVulnerability Meltdown:          Not affected\nVulnerability Mmio stale data:   Not affected\nVulnerability Retbleed:          Not affected\nVulnerability Spec store bypass: Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:        Vulnerable: eIBRS with unprivileged eBPF\nVulnerability Srbds:             Not affected\nVulnerability Tsx async abort:   Not affected\n\nVersions of relevant libraries:\n[pip3] numpy==1.26.4\n[pip3] torch==2.5.1+cpu\n[pip3] torch-npu==2.5.1\n[pip3] torchvision==0.20.1+cpu\n[conda] Could not collect",
+  "transformers_version": "5.2.0",
+  "lm_eval_version": "0.4.12.dev0",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_eos_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_bos_token": [
+    "<|begin_of_text|>",
+    "128000"
+  ],
+  "eot_token_id": 128001,
+  "max_length": 131072,
+  "task_hashes": {
+    "mmlu_redux_abstract_algebra_generative": "6373dc74f1e9dbe1cdee552f48321616bb0f93e391eaafa0bcd16b9a55a08371",
+    "mmlu_redux_anatomy_generative": "742b4fdaaa32a8bca6b8566c2cda439dce5461b32b9b9a4bce665ef6ae69615e",
+    "mmlu_redux_astronomy_generative": "f8307c4a677161f4866ad9ce0160fc4ff97d43547e73a0580d840e6d89544c62",
+    "mmlu_redux_college_biology_generative": "676702c0fec62cb143c8d6fb4b243bb3d5739f1985ecff049303d9a9e406bf67",
+    "mmlu_redux_college_chemistry_generative": "db724f1b766c5aca7916b17a182974a397ef281bc1a59f84458b71064f3a43a5",
+    "mmlu_redux_college_computer_science_generative": "7e00e2cc9fef86e31c52520bbae0de4c499ec6fb26da8ff7e7f9c6cf63d8c5fe",
+    "mmlu_redux_college_mathematics_generative": "1f1677b7b8498d8a6e56b3d577246e783d12d292e3117a7e92115c226527f089",
+    "mmlu_redux_college_physics_generative": "193990fce483f47c6ece7e4eab918d56f7daef472b2bacac53c2c80542cab608",
+    "mmlu_redux_computer_security_generative": "427d86c85ecb689bccb2e51c73117d7ff0ef2f05b11724e8bccebf9673b1425d",
+    "mmlu_redux_conceptual_physics_generative": "e8fe81d8b4dec5aef1c509993fb8a0a197c34488adb3b360ad4725d329373c8a",
+    "mmlu_redux_electrical_engineering_generative": "1c2bd56ce7adc809b4a3470f80bfc53c7a7fe6da3224349cd75a6ca9f4f4d901",
+    "mmlu_redux_elementary_mathematics_generative": "876f6e37be23f3730de73393c53271618f08f879b526a8d710c2e96c53974217",
+    "mmlu_redux_high_school_biology_generative": "e66a4f1b2eb610650d4173765032034bc6c899caee0fa3c6b147b7ee551cca15",
+    "mmlu_redux_high_school_chemistry_generative": "53a3233bbe543e6f1c3ae610aca6357315211129e34a67c1bf5363b362bb4fb6",
+    "mmlu_redux_high_school_computer_science_generative": "66510726f597a0b0b7b603d8280bfc0610cfbfa566dcee35253a75252663450f",
+    "mmlu_redux_high_school_mathematics_generative": "fcc3779cf1789ae58f6e5c5e04375147ec3243f414efde96b5e34155ed439b8c",
+    "mmlu_redux_high_school_physics_generative": "a794d05fbe1ff31a2dd0f6ea6305f45c120dd7110db2dd981e8e65bb4a5cd507",
+    "mmlu_redux_high_school_statistics_generative": "c15ef3975f93c5f6799a7af63fcfe5b1f215256a42a642745eebefb1dead04c3",
+    "mmlu_redux_machine_learning_generative": "f8ae7a92310fdc48a5a50eaa6aa97e3eebe8377171b51bf5e3cd7471eb445289",
+    "mmlu_redux_business_ethics_generative": "88f08c7370214fd14793e49db87dd514f4d99293c71b0289b11984f052eb9e3b",
+    "mmlu_redux_clinical_knowledge_generative": "b3ff0aaa35f1be3af2ce80e4c672a84ac1fc2d81a29d12c07e941b44e910fe77",
+    "mmlu_redux_college_medicine_generative": "3e358daa0b439d32970964619a401a21b4f9cdcc9a78ddec8f249af8c6024c39",
+    "mmlu_redux_global_facts_generative": "35c70944a948a6d414efaf4b9843083a945a16164aa9af5c6533b48534547f84",
+    "mmlu_redux_human_aging_generative": "15d609eb0dfb74c4f6950efca4304a7bc9e16e795ae61d5ed5f1fe1c8165e16d",
+    "mmlu_redux_management_generative": "9554d287c63ae4497ce7bf5cb8a248912895adae6a7094fb9047b395b984bf70",
+    "mmlu_redux_marketing_generative": "e3e1cff77134b5ab9b6545258aa1ea9df6983c4005f9b020bc48db89dd680342",
+    "mmlu_redux_medical_genetics_generative": "e32605170ccd20db74936463bea4531c7f6dff0426ebf37f477b29d3b0d75f36",
+    "mmlu_redux_miscellaneous_generative": "2627aaa7beba368833a695eedefed547acf80325bdaf18b9d7e1da8e2eadb66b",
+    "mmlu_redux_nutrition_generative": "73ba898b64c8431f3d4474734372cc7be035bc403806cdb5983a8bcb9fe23fdd",
+    "mmlu_redux_professional_accounting_generative": "75790be66ed9d1f001ac91d44ebd565e9e7d2ee4211f3af3abcc4cf423f8707e",
+    "mmlu_redux_professional_medicine_generative": "dd97ce6520ef383721324edcad12d417be878db63063bfacffd6e2ba4db838fa",
+    "mmlu_redux_virology_generative": "78b6f9e72e9b376637d75de1b4da5015c338d1abbbb137dfab7e7480e1536e1e",
+    "mmlu_redux_econometrics_generative": "64e25580f762498e97d2dc351274491d33eb7f96c07b81223afb64093ba4bb9a",
+    "mmlu_redux_high_school_geography_generative": "b7629832d8ae6eb6e837fce6cee9d6a4d3e6fb045ba808a00bae061ec099e5cf",
+    "mmlu_redux_high_school_government_and_politics_generative": "eff1b349e8124b387cfc1f598bbd0ca26a7eaf9ffa0765e095cbcb988eaeb4e8",
+    "mmlu_redux_high_school_macroeconomics_generative": "1de1419c2a0c0c70e0f9bc54f3fabd7712e8e35fd059fcf890c62637936bc9e0",
+    "mmlu_redux_high_school_microeconomics_generative": "985cb8e2deaa9cda23b223c82cebe7ece3cc443779e2585af673175b9bc082e2",
+    "mmlu_redux_high_school_psychology_generative": "9ac0f39644740f092bfa4d7b560b3595a10194418584c450e9855f1d78fce231",
+    "mmlu_redux_human_sexuality_generative": "897f9868028d7be69d19d77853816055cc319c03d1d7d7081b3f27f3303a1414",
+    "mmlu_redux_professional_psychology_generative": "7c3d2f9653476f8601ed61afaa0d93adcec02fbbed15b08eaaff31c38439f68f",
+    "mmlu_redux_public_relations_generative": "ff03bd34cd2740d47d610bbaf65c5f0de04d734fec7de0b18ca7c182161d8716",
+    "mmlu_redux_security_studies_generative": "b8f8ef6541895811db43bad30849939734a8feef556d8e7483efbc0c898f30e6",
+    "mmlu_redux_sociology_generative": "22c2288e17a3294ae8a7f0f6e51d3821556018b0937fff4944ae83572f1a403b",
+    "mmlu_redux_us_foreign_policy_generative": "26c7dbaa0a2371a884a11e31087c41604d835d52fd9815d3a44d7946109d8989",
+    "mmlu_redux_formal_logic_generative": "87762f21a851d5eca76ff5889fe954d97d5331e17b5e4ca775fda1c0558ce44a",
+    "mmlu_redux_high_school_european_history_generative": "17c1ddb06cb39f153a3f3c95e5e6e48cee0bec4604623bb6f2b6ff96f4eb14cc",
+    "mmlu_redux_high_school_us_history_generative": "165bab115365896be0312cce4041d763e9ca2f89ee19f688343adc3665b11bfb",
+    "mmlu_redux_high_school_world_history_generative": "34a0184c44a7709446f2c78dd47ae947c95ffaa4603b4b1fd497084334cb2ad1",
+    "mmlu_redux_international_law_generative": "9569a471cf8eee8ef6f70e658590db96c40a5a51bf93ddc781fdb3294794de78",
+    "mmlu_redux_jurisprudence_generative": "fe9cd06e9dd6484a479e2bb6fc5ea12a9956213e4986b53b72ca1d5218196f5e",
+    "mmlu_redux_logical_fallacies_generative": "d70b49faa2bbb292ccf02e85d6754940736b44e67c34101d6b75d32cff36b431",
+    "mmlu_redux_moral_disputes_generative": "8dfc83d37f382b77ccd0a813dd2c0db446abd2ca2e1db0d9c6ff56648a5fb825",
+    "mmlu_redux_moral_scenarios_generative": "01d0f7d6ca541993ff262562124165bc47abc529c8a090f94bcd537919c88e3f",
+    "mmlu_redux_philosophy_generative": "cdd3b8143beda40c5bec255d2ad56c09db751cd4a1d0056d177c1712fd5ca9d8",
+    "mmlu_redux_prehistory_generative": "a1f29deed99904f4cad4fdbe936337b5e0f5e9fa09e3b4dd98c2edc35cf576b4",
+    "mmlu_redux_professional_law_generative": "de03fdffb6d3503d0d95381ee6d5d21d25602aa54ebabaa7f0b82c6554167254",
+    "mmlu_redux_world_religions_generative": "e6fe96ac2655777916117a632ab4f8e41a2c1b6ff5d5cbfd868b2f74223997d8"
+  },
+  "model_source": "hf",
+  "model_name": "/afs-c-mtc/gongruihao/Meta-Llama-3.1-8B/bsline",
+  "model_name_sanitized": "__afs-c-mtc__gongruihao__Meta-Llama-3.1-8B__bsline",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": null,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "total_evaluation_time_seconds": "27903.405818469822"
+}
